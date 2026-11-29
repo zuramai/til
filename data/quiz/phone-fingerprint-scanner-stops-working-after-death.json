@@ -1,0 +1,49 @@
+{
+  "slug": "phone-fingerprint-scanner-stops-working-after-death",
+  "title": "Phone Fingerprint Scanner Stops Working After Death",
+  "url": "/phone-fingerprint-scanner-stops-working-after-death/",
+  "sourceHash": "3b89ad650c615498396b3966db8e5fbc9492361bcf329ebf4dd029399a30a1c0",
+  "promptVersion": 1,
+  "model": "deepseek/deepseek-v4.1-flash-1017",
+  "generatedAt": "2026-11-29T22:44:51.043Z",
+  "cards": [
+    {
+      "id": "phone-fingerprint-scanner-stops-working-after-death-1c9fddd930",
+      "type": "recall",
+      "difficulty": "easy",
+      "prompt": "What does a phone fingerprint scanner detect from a fingerprint?",
+      "answer": "An electrical signal produced by the ridges in the print.",
+      "explanation": "The ridge pattern affects the electrical signal the scanner reads, rather than simply photographing the finger."
+    },
+    {
+      "id": "phone-fingerprint-scanner-stops-working-after-death-8e01bdf048",
+      "type": "cloze",
+      "difficulty": "medium",
+      "prompt": "After death, the skin's ____ dries out, which can completely change the signal a fingerprint scanner reads.",
+      "answer": "moisture",
+      "explanation": "The post says this drying changes the electrical signal, which is why the scanner may stop working."
+    },
+    {
+      "id": "phone-fingerprint-scanner-stops-working-after-death-a24d1627ab",
+      "type": "mcq",
+      "difficulty": "medium",
+      "prompt": "Why can you often tap a phone screen with your nose while a gloved finger struggles to do the same?",
+      "options": [
+        "A nose has clearer fingerprint ridges than a finger",
+        "A glove blocks the finger's electrical interaction, while nose skin can still work",
+        "Noses are always stored as emergency fingerprints",
+        "Gloves increase the electrical signal too much"
+      ],
+      "correct": 1,
+      "answer": "A glove blocks the finger from providing the needed electrical signal, but nose skin can still interact with the screen."
+    },
+    {
+      "id": "phone-fingerprint-scanner-stops-working-after-death-c6fc8cb589",
+      "type": "scenario",
+      "difficulty": "hard",
+      "prompt": "A friend claims a dead person's fingerprint should still unlock a phone because fingerprint ridges are permanent. What is wrong with that reasoning?",
+      "answer": "The scanner depends on an electrical signal affected by skin moisture; after death the skin dries and the signal can change enough that the print no longer works.",
+      "explanation": "Permanent ridge shape is not the only requirement; the scanner also needs a usable electrical signal from the skin."
+    }
+  ]
+}
