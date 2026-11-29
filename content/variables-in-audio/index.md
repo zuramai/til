@@ -4,7 +4,7 @@ date: 2026-11-28T16:35:58+00:00
 draft: false
 tags:
   - Tech
-language: en
+language: id
 ---
 When buying an audio devices such as IEM or TWS, we have to consider these variables:
 
