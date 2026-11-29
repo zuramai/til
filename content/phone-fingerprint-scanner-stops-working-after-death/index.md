@@ -1,10 +1,10 @@
 ---
 title: Phone Fingerprint Scanner Stops Working After Death
 date: 2026-11-29T22:38:08+00:00
-draft: true
+draft: false
 tags:
-  - Language
-language: de
+  - Random
+language: en
 ---
 Because fingerprint scanner detects electrical signal caused by the ridges in the prints. Once a person dies, the moisture in the skin dries out and completely change the signals.
 
