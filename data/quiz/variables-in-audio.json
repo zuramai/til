@@ -2,130 +2,143 @@
   "slug": "variables-in-audio",
   "title": "Variables In Audio",
   "url": "/variables-in-audio/",
-  "sourceHash": "09076f2d9541ce03eb25968a2c2e00167d024d9774daf299d5bbeb6b9ec44426",
+  "sourceHash": "1a6f56b125f34fc9524783d91f9323c3681a7fc9c7a18c90c3161208a00e13c3",
   "promptVersion": 1,
   "model": "deepseek/deepseek-v4.1-flash-1017",
-  "generatedAt": "2026-11-28T16:47:12.417Z",
+  "generatedAt": "2026-11-29T11:28:08.590Z",
   "cards": [
     {
-      "id": "variables-in-audio-47fcb34750",
+      "id": "variables-in-audio-0dffc1a90e",
       "type": "recall",
       "difficulty": "easy",
-      "prompt": "Saat orang membicarakan 'tonality' sebuah IEM, sebenarnya apa yang sedang dibahas?",
-      "answer": "Karakter atau 'rasa' suara IEM tersebut, yang bisa dicocokkan dengan selera atau genre lewat grafik FR.",
-      "explanation": "Tonality adalah soal rasa, bukan soal seberapa 'mahal' atau 'canggih' drivernya."
+      "prompt": "Saat memilih IEM, apa yang dimaksud dengan tonality?",
+      "answer": "Karakter atau 'rasa' suara IEM, yang bisa dicocokkan dengan selera atau genre lewat grafik FR.",
+      "explanation": "Tonality adalah soal rasa, bukan sekadar spesifikasi teknis."
     },
     {
-      "id": "variables-in-audio-7e72c9e0ca",
+      "id": "variables-in-audio-dda9db5d31",
       "type": "cloze",
       "difficulty": "easy",
-      "prompt": "Pada FR Graph, bagian ____ yang menentukan dentuman dalam (rumble) dan biasanya disukai untuk EDM atau Hip-hop.",
+      "prompt": "Pada FR Graph, bagian ____ menentukan dentuman dalam (rumble) dan cocok untuk EDM/Hip-hop.",
       "answer": "sub-bass",
-      "explanation": "Sub-bass ada di ujung kiri grafik, wilayah frekuensi paling rendah."
+      "explanation": "Sub-bass ada di ujung kiri grafik dan memberi sensasi dentuman dalam."
     },
     {
-      "id": "variables-in-audio-fea0b6d426",
+      "id": "variables-in-audio-40e27a7029",
+      "type": "recall",
+      "difficulty": "medium",
+      "prompt": "Pada FR Graph, mid-bass berperan memberikan apa pada musik?",
+      "answer": "Punch pada kick drum atau bass.",
+      "explanation": "Sub-bass memberi dentuman dalam, sedangkan mid-bass memberi hentakan."
+    },
+    {
+      "id": "variables-in-audio-4bd5a88ca4",
       "type": "mcq",
       "difficulty": "medium",
-      "prompt": "Sebuah IEM terasa sangat 'punchy' setiap kali kick drum dan bass dipukul. Bagian grafik mana yang paling bertanggung jawab?",
+      "prompt": "Bagian midrange mana yang memberi warmth pada vokal pria?",
       "options": [
-        "Sub-bass",
-        "Mid-bass",
         "Lower-mid",
+        "Upper-mid",
+        "Sub-bass",
         "Treble"
       ],
-      "correct": 1,
-      "answer": "Mid-bass — wilayah inilah yang memberi punch pada kick drum dan bass.",
-      "explanation": "Sub-bass terasa sebagai getaran dalam, sedangkan mid-bass terasa sebagai pukulan."
+      "correct": 0,
+      "answer": "Lower-mid — upper-mid lebih berperan pada clarity vokal wanita."
     },
     {
-      "id": "variables-in-audio-ec0f333cd8",
-      "type": "recall",
-      "difficulty": "medium",
-      "prompt": "Bagian midrange dibagi dua. Bagian mana yang menghangatkan vokal pria, dan bagian mana yang menjernihkan vokal wanita?",
-      "answer": "Lower-mid memberi warmth pada vokal pria, upper-mid memberi clarity pada vokal wanita."
-    },
-    {
-      "id": "variables-in-audio-b2d911b239",
-      "type": "riddle",
-      "difficulty": "medium",
-      "prompt": "Aku bersembunyi di sisi kanan grafik. Tanpa aku, musik terasa tertutup; denganku, suara terasa jernih dan lapang seperti udara terbuka. Siapa aku?",
-      "answer": "Treble.",
-      "explanation": "Treble yang pas memberi kesan jernih dan airy (terbuka)."
-    },
-    {
-      "id": "variables-in-audio-13b3e52adb",
-      "type": "mcq",
-      "difficulty": "medium",
-      "prompt": "Dua IEM punya grafik FR yang hampir identik, tapi kualitas suaranya terasa jauh berbeda. Apa penjelasan paling masuk akal?",
-      "options": [
-        "Grafik FR pasti salah ukur",
-        "Perbedaan ada di technicality, yang tidak tercermin di grafik",
-        "Yang satu pasti palsu",
-        "Grafik FR hanya berlaku untuk TWS, bukan IEM"
-      ],
-      "correct": 1,
-      "answer": "Perbedaan ada pada technicality — faktor ini tidak masuk ke dalam grafik FR.",
-      "explanation": "Tonality mirip belum tentu pengalaman mendengarnya sama."
-    },
-    {
-      "id": "variables-in-audio-bef38bedf4",
-      "type": "scenario",
-      "difficulty": "hard",
-      "prompt": "Temanmu mengeluh: di lagu favoritnya, gitar, piano, dan vokal terdengar saling menumpuk sehingga sulit fokus ke salah satunya. Aspek technicality apa yang kurang pada IEM-nya?",
-      "answer": "Separation — kemampuannya memisahkan instrumen sehingga suara tidak saling menumpuk."
-    },
-    {
-      "id": "variables-in-audio-ff6384cff9",
-      "type": "recall",
+      "id": "variables-in-audio-dcdd0f03fb",
+      "type": "cloze",
       "difficulty": "easy",
-      "prompt": "Kalau kamu bisa merasakan suara drum di depan, gitar di kanan, dan vokal di kiri, kemampuan IEM apa yang sedang bekerja?",
-      "answer": "Imaging, yaitu penempatan arah datangnya suara."
+      "prompt": "Treble yang pas memberikan kesan suara ____ dan terbuka (airy).",
+      "answer": "jernih",
+      "explanation": "Treble berada di bagian kanan grafik FR."
     },
     {
-      "id": "variables-in-audio-c4efa77ea9",
+      "id": "variables-in-audio-4bc9aa349f",
       "type": "myth_or_fact",
       "difficulty": "medium",
-      "prompt": "Kalau dua IEM punya grafik FR yang sama persis, kualitas suaranya dijamin sama.",
+      "prompt": "Dua IEM dengan grafik FR yang mirip pasti terdengar sama bagusnya.",
       "correct": false,
-      "answer": "Mitos — tonality bisa mirip, tetapi technicality (separation, imaging, soundstage, timbre, coherence) tidak terlihat di grafik dan bisa membuat kualitas suara berbeda jauh."
+      "answer": "Salah — technicality tidak tercermin di FR graph, jadi kualitas suara bisa berbeda jauh.",
+      "explanation": "FR graph hanya menggambarkan tonality, bukan separation, imaging, soundstage, timbre, atau coherence."
     },
     {
-      "id": "variables-in-audio-adc98aa9a2",
-      "type": "odd_one_out",
+      "id": "variables-in-audio-0cb73ba7a9",
+      "type": "recall",
       "difficulty": "medium",
-      "prompt": "Mana yang BUKAN termasuk technicality?",
+      "prompt": "Apa yang dimaksud separation pada IEM?",
+      "answer": "Kemampuan memisahkan instrumen seperti gitar, piano, dan vokal agar tidak saling numpuk."
+    },
+    {
+      "id": "variables-in-audio-3c42b2ff9f",
+      "type": "mcq",
+      "difficulty": "medium",
+      "prompt": "Kemampuan IEM menempatkan arah datangnya suara (depan, kanan, belakang, kiri) disebut?",
       "options": [
         "Separation",
         "Imaging",
         "Soundstage",
-        "Mid-bass"
+        "Timbre"
+      ],
+      "correct": 1,
+      "answer": "Imaging — ia mengatur posisi arah suara."
+    },
+    {
+      "id": "variables-in-audio-575ed74e2a",
+      "type": "scenario",
+      "difficulty": "hard",
+      "prompt": "Temanmu bilang IEM-nya terasa seperti konser di ruangan sempit, padahal instrumennya terpisah jelas. Variabel mana yang sedang ia nilai?",
+      "answer": "Soundstage — kesan luas atau sempitnya panggung suara, bukan keterpisahan instrumen.",
+      "explanation": "Separation soal instrumen tidak menumpuk; soundstage soal luas panggung suara."
+    },
+    {
+      "id": "variables-in-audio-cac76b1b98",
+      "type": "odd_one_out",
+      "difficulty": "medium",
+      "prompt": "Mana yang BUKAN termasuk technicality IEM?",
+      "options": [
+        "Separation",
+        "Imaging",
+        "Timbre",
+        "Sub-bass"
       ],
       "correct": 3,
-      "answer": "Mid-bass — itu bagian dari tonality/frequency response yang terlihat di grafik, bukan technicality."
+      "answer": "Sub-bass adalah bagian dari FR graph/tonality, bukan technicality."
     },
     {
-      "id": "variables-in-audio-d1c527a835",
+      "id": "variables-in-audio-dc90820873",
       "type": "cloze",
-      "difficulty": "medium",
-      "prompt": "____ menunjukkan seberapa akurat earphone mereproduksi karakter unik dari tiap instrumen (naturalitas).",
-      "answer": "Timbre",
-      "explanation": "Timbre sering disebut juga naturalitas suara."
-    },
-    {
-      "id": "variables-in-audio-65a14b8909",
-      "type": "explain",
       "difficulty": "easy",
-      "prompt": "Jelaskan seperti ke anak 10 tahun: apa itu soundstage pada IEM?",
-      "answer": "Bayangkan musisi tampil di atas panggung. Soundstage adalah seberapa luas panggung itu terasa di telingamu — sempit dan sesak, atau lebar dan lapang.",
-      "explanation": "Soundstage hanya soal kesan keluasan, bukan arah suara (itu imaging)."
+      "prompt": "____ menunjukkan seberapa akurat earphone mereproduksi karakter unik tiap instrumen.",
+      "answer": "Timbre",
+      "explanation": "Timbre juga sering disebut naturalitas."
     },
     {
-      "id": "variables-in-audio-8e94fd5ce5",
-      "type": "recall",
-      "difficulty": "hard",
-      "prompt": "Sebuah IEM terasa 'patah' saat suara berpindah dari bass ke tengah ke treble. Aspek technicality mana yang bermasalah?",
-      "answer": "Coherence, yaitu kepaduan transisi suara antar frekuensi."
+      "id": "variables-in-audio-5d496d4d41",
+      "type": "explain",
+      "difficulty": "medium",
+      "prompt": "Jelaskan seperti ke anak 10 tahun: kenapa dua IEM bisa punya grafik FR mirip tapi terasa beda?",
+      "answer": "Grafik FR cuma menunjukkan 'resep rasa' bass, mid, dan treble. Tapi ada hal lain seperti separation, imaging, dan soundstage yang tidak kelihatan di grafik, jadi suaranya tetap bisa terasa jauh berbeda."
+    },
+    {
+      "id": "variables-in-audio-7be4809726",
+      "type": "sequence",
+      "difficulty": "easy",
+      "prompt": "Urutkan bagian FR Graph dari kiri ke kanan.",
+      "items": [
+        "Bass",
+        "Midrange",
+        "Treble"
+      ],
+      "answer": "Dari kiri ke kanan: bass, midrange, lalu treble."
+    },
+    {
+      "id": "variables-in-audio-133897b1c6",
+      "type": "riddle",
+      "difficulty": "medium",
+      "prompt": "Aku tak terlihat di FR Graph, tapi bisa membuat dua IEM bertonality sama terdengar jauh berbeda. Siapa aku?",
+      "answer": "Technicality.",
+      "explanation": "Technicality mencakup separation, imaging, soundstage, timbre, dan coherence."
     }
   ]
 }
