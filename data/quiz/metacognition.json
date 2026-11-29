@@ -2,69 +2,81 @@
   "slug": "metacognition",
   "title": "Metacognition",
   "url": "/metacognition/",
-  "sourceHash": "92a2bc963b2f68c7a5b4672912a82b942ada3bcd2dae9a598e0abb80c5e4c81d",
+  "sourceHash": "cbf933c2c16b9f8fd0b2819fe9e1fa825f96c4871f489fc3dfb480a861a359b4",
   "promptVersion": 1,
   "model": "deepseek/deepseek-v4.1-flash-1017",
-  "generatedAt": "2026-11-18T15:55:59.527Z",
+  "generatedAt": "2026-11-29T22:45:17.328Z",
   "cards": [
     {
-      "id": "metacognition-37c78dec38",
+      "id": "metacognition-c677617dc3",
       "type": "recall",
       "difficulty": "easy",
-      "prompt": "What is metacognition?",
-      "answer": "Thinking about your own thinking — stepping back to observe and reflect on how your mind is working.",
-      "explanation": "It's a second layer of thought: the mind turning its attention back onto itself."
+      "prompt": "In one sentence, what is metacognition?",
+      "answer": "Thinking about your own thinking — stepping back to observe and reflect on your own thought process.",
+      "explanation": "The key move is distance: you become an observer of your mind rather than just its user."
     },
     {
-      "id": "metacognition-5fe8677c20",
+      "id": "metacognition-17348ad617",
       "type": "cloze",
       "difficulty": "easy",
-      "prompt": "The human ability to step back, observe and reflect on one's own thought process is known as ______.",
-      "answer": "metacognition"
+      "prompt": "Pausing mid-task to ask yourself 'am I actually following this argument, or just skimming?' is an exercise of ____.",
+      "answer": "metacognition",
+      "explanation": "Reflecting on your thoughts and noticing when you're distracted or unsure are textbook metacognitive moments."
     },
     {
-      "id": "metacognition-73ebacd072",
-      "type": "recall",
-      "difficulty": "medium",
-      "prompt": "Does everyone have the same amount of metacognitive skill?",
-      "answer": "No — most people have the ability, but how strong that skill is varies from person to person."
-    },
-    {
-      "id": "metacognition-3e3dccf94c",
+      "id": "metacognition-6c38e13aee",
       "type": "myth_or_fact",
       "difficulty": "medium",
-      "prompt": "Metacognition is something you either have or don't have — there are no degrees of it.",
+      "prompt": "Everyone who has metacognition has roughly the same amount of it.",
       "correct": false,
-      "answer": "Myth: most people possess the ability, but the skill level differs between individuals."
+      "answer": "Myth — most people have metacognitive ability, but the skill level differs from person to person.",
+      "explanation": "Having the capacity and being good at it are two separate things."
     },
     {
-      "id": "metacognition-340d656f7d",
+      "id": "metacognition-7fcf26597c",
       "type": "mcq",
       "difficulty": "medium",
-      "prompt": "Which of these is the clearest example of metacognition in action?",
+      "prompt": "Which behavior is the clearest demonstration of metacognition?",
       "options": [
-        "Noticing mid-task that your mind has drifted and you feel unsure",
-        "Memorizing a formula by repeating it ten times",
-        "Following a recipe step by step without thinking",
-        "Solving a problem you have solved many times before"
+        "Noticing you zoned out while reading and deciding to re-read the page",
+        "Memorizing a list of dates for an exam",
+        "Solving a math problem quickly and correctly",
+        "Following a recipe step by step without pausing to check"
       ],
       "correct": 0,
-      "answer": "Noticing mid-task that you drifted or feel unsure — that's observing your own thought process as it happens.",
-      "explanation": "Reflecting on your thoughts, gauging your decisions and catching distraction are all named examples of metacognition."
+      "answer": "Noticing you zoned out and re-reading — it involves observing your own mental state and adjusting.",
+      "explanation": "The other options are just cognitive work; only the first involves monitoring that work."
     },
     {
-      "id": "metacognition-018a3f32d4",
+      "id": "metacognition-b136e54192",
+      "type": "odd_one_out",
+      "difficulty": "medium",
+      "prompt": "Which of these is NOT an example of metacognition?",
+      "options": [
+        "Recalling a friend's phone number from memory",
+        "Noticing that you are distracted",
+        "Questioning whether a decision you made is sound",
+        "Realizing you feel unsure about an answer"
+      ],
+      "correct": 0,
+      "answer": "Recalling a phone number is plain memory retrieval — no observation or reflection on your own thinking is involved.",
+      "explanation": "Metacognition is about monitoring thought, not about producing content from memory."
+    },
+    {
+      "id": "metacognition-e657b12a53",
       "type": "scenario",
       "difficulty": "hard",
-      "prompt": "Your friend studies for an hour, then only afterwards realizes they spent most of it daydreaming. Which metacognitive habit were they missing, and what would it look like in practice?",
-      "answer": "Real-time awareness of their own thinking state — catching the distraction or uncertainty while it happens instead of after, and gauging whether their decisions (like staying on that task) are working."
+      "prompt": "A friend keeps feeling confident about their answers yet is often surprised by mistakes. What metacognitive habit would you suggest they build?",
+      "answer": "Pause and inspect their own thinking before committing — gauge how sure they really are and notice signs of distraction or uncertainty, rather than trusting the feeling of confidence.",
+      "explanation": "Metacognition means stepping back to observe your thought process, which is exactly what a false sense of confidence skips."
     },
     {
-      "id": "metacognition-d715b29b6a",
+      "id": "metacognition-1392f12548",
       "type": "explain",
-      "difficulty": "medium",
-      "prompt": "Explain like I'm 10: what does it mean to think about your own thinking?",
-      "answer": "Your brain normally just does things — reads, decides, remembers. Metacognition is when your brain acts like a little coach watching itself: 'Am I actually paying attention? Was that choice a good one? Do I really know this?' That watching-and-checking is metacognition."
+      "difficulty": "hard",
+      "prompt": "Explain like I'm 10: what does it mean to 'think about your own thinking'?",
+      "answer": "It's like your brain having a second pair of eyes that watches what the first pair is doing. Those eyes notice things like 'I'm confused here' or 'I got distracted' so you can fix it.",
+      "explanation": "The second pair of eyes is the reflective step-back that defines metacognition."
     }
   ]
 }
