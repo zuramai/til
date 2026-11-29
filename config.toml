@@ -18,6 +18,10 @@ enableGitInfo = false
 enableRobotsTXT = true
 canonifyURLs = true
 
+[caches]
+  [caches.images]
+    dir = ':cacheDir/images'
+
 [module]
   [[module.imports]]
     path = "upgan"
