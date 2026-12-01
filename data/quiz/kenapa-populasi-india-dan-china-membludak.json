@@ -1,0 +1,100 @@
+{
+  "slug": "kenapa-populasi-india-dan-china-membludak",
+  "title": "Kenapa Populasi India Dan China Membludak",
+  "url": "/kenapa-populasi-india-dan-china-membludak/",
+  "sourceHash": "0851095b49881018f4499df14a8c19f3757ee459df86b624bd5fbd82b08a9f59",
+  "promptVersion": 1,
+  "model": "deepseek/deepseek-v4.1-flash-1017",
+  "generatedAt": "2026-12-01T00:43:25.010Z",
+  "cards": [
+    {
+      "id": "kenapa-populasi-india-dan-china-membludak-1d70f6f2ca",
+      "type": "recall",
+      "difficulty": "easy",
+      "prompt": "Mengapa wilayah dengan tanah subur yang luas bisa mendorong populasi menjadi besar?",
+      "answer": "Karena tanah subur menghasilkan lebih banyak makanan; makanan yang melimpah memungkinkan lebih banyak orang bertahan hidup dan populasi bertambah.",
+      "explanation": "Rantai sederhananya: lahan subur -> pangan banyak -> populasi tumbuh."
+    },
+    {
+      "id": "kenapa-populasi-india-dan-china-membludak-a7c2c36c29",
+      "type": "cloze",
+      "difficulty": "medium",
+      "prompt": "Di masyarakat agraris tropis, anak dianggap membawa ____ karena diharapkan ikut membantu orang tua mencari nafkah.",
+      "answer": "rezeki",
+      "explanation": "Ungkapan banyak anak banyak rezeki muncul dari kebutuhan tenaga kerja keluarga."
+    },
+    {
+      "id": "kenapa-populasi-india-dan-china-membludak-bd9b5aae12",
+      "type": "mcq",
+      "difficulty": "medium",
+      "prompt": "Apa inti Teori Padi Budaya (Rice Theory of Culture) dari Thomas Talhelm?",
+      "options": [
+        "Kebiasaan nenek moyang membentuk pola pikir manusia hari ini",
+        "Populasi besar hanya ditentukan oleh luas wilayah",
+        "Kultur padi lebih individualis daripada kultur gandum",
+        "Kultur gandum selalu memakai irigasi terpusat"
+      ],
+      "correct": 0,
+      "answer": "Kebiasaan nenek moyang membentuk mindset manusia sekarang. Teori ini membandingkan kultur padi dan gandum."
+    },
+    {
+      "id": "kenapa-populasi-india-dan-china-membludak-a52d9d9492",
+      "type": "recall",
+      "difficulty": "easy",
+      "prompt": "Teori Padi Budaya membedakan dua jenis kultur utama. Apa saja?",
+      "answer": "Kultur padi dan kultur gandum."
+    },
+    {
+      "id": "kenapa-populasi-india-dan-china-membludak-86ff6739a4",
+      "type": "mcq",
+      "difficulty": "medium",
+      "prompt": "Mengapa orang dari kultur padi atau agraris cenderung lebih gotong royong?",
+      "options": [
+        "Karena pertanian padi butuh tenaga kerja intensif dan komunitas",
+        "Karena mereka lebih mengandalkan curah hujan dan lahan mandiri",
+        "Karena mereka tidak pernah memakai irigasi",
+        "Karena mereka hidup di dataran tinggi subtropis"
+      ],
+      "correct": 0,
+      "answer": "Karena budidaya padi membutuhkan kerja intensif dan komunitas, sehingga mendorong kerja sama."
+    },
+    {
+      "id": "kenapa-populasi-india-dan-china-membludak-fae42bf1b2",
+      "type": "odd_one_out",
+      "difficulty": "medium",
+      "prompt": "Mana yang bukan ciri kultur gandum dalam teori tersebut?",
+      "options": [
+        "Mengandalkan curah hujan",
+        "Mengelola lahan secara mandiri",
+        "Memakai irigasi terpusat yang rumit",
+        "Cenderung berpikir analitis"
+      ],
+      "correct": 2,
+      "answer": "Irigasi terpusat yang rumit bukan ciri kultur gandum; kultur gandum lebih mengandalkan curah hujan dan lahan mandiri."
+    },
+    {
+      "id": "kenapa-populasi-india-dan-china-membludak-4a370ac4ae",
+      "type": "myth_or_fact",
+      "difficulty": "medium",
+      "prompt": "Kultur gandum cenderung bergantung pada sistem irigasi terpusat yang rumit.",
+      "correct": false,
+      "answer": "Mitos. Kultur gandum justru lebih mengandalkan curah hujan dan pengelolaan lahan mandiri; irigasi terpusat rumit lebih dekat dengan kultur padi atau agraris."
+    },
+    {
+      "id": "kenapa-populasi-india-dan-china-membludak-426628cf1f",
+      "type": "scenario",
+      "difficulty": "hard",
+      "prompt": "Temanmu bilang orang di negara empat musim lebih analitis karena makanannya lebih sedikit. Koreksi penjelasan itu berdasarkan Teori Padi Budaya.",
+      "answer": "Bukan karena makanan lebih sedikit, tetapi karena mereka harus memprediksi kapan hujan atau salju turun untuk bertahan hidup; kebiasaan itu melatih cara berpikir analitis.",
+      "explanation": "Tekanan musim ekstrem menuntut perencanaan dan prediksi."
+    },
+    {
+      "id": "kenapa-populasi-india-dan-china-membludak-5e129479e3",
+      "type": "explain",
+      "difficulty": "medium",
+      "prompt": "Jelaskan seperti ke anak 10 tahun: mengapa orang Indonesia sering digambarkan lebih santai secara default?",
+      "answer": "Karena alamnya dianggap sudah menyediakan kebutuhan hidup, jadi orang tidak terlalu dituntut memperhitungkan musim ekstrem seperti hujan atau salju. Ini membentuk sikap yang lebih santai.",
+      "explanation": "Kontrasnya, daerah empat musim menuntut prediksi cuaca agar bisa bertahan."
+    }
+  ]
+}
