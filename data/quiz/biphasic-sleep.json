@@ -1,0 +1,102 @@
+{
+  "slug": "biphasic-sleep",
+  "title": "Biphasic Sleep",
+  "url": "/biphasic-sleep/",
+  "sourceHash": "8a9f439c9bc777e640b68f33fde53b150bdb2f3db06e3f608259f228ec091141",
+  "promptVersion": 1,
+  "model": "deepseek/deepseek-v4.1-flash-1017",
+  "generatedAt": "2026-12-02T15:33:01.770Z",
+  "cards": [
+    {
+      "id": "biphasic-sleep-d598535632",
+      "type": "recall",
+      "difficulty": "easy",
+      "prompt": "What is biphasic sleep?",
+      "answer": "Splitting sleep into two separate periods across the 24-hour day instead of one continuous stretch.",
+      "explanation": "The post uses two 4-hour sleep blocks as an example, which together add up to a full night's sleep."
+    },
+    {
+      "id": "biphasic-sleep-5e22574040",
+      "type": "cloze",
+      "difficulty": "easy",
+      "prompt": "Two 4-hour sleep periods add up to ____ hours of total sleep.",
+      "answer": "8",
+      "explanation": "That matches the usual recommended sleep duration mentioned in the post."
+    },
+    {
+      "id": "biphasic-sleep-0c1c339746",
+      "type": "recall",
+      "difficulty": "medium",
+      "prompt": "Which brain structure produces melatonin, and what does melatonin help regulate?",
+      "answer": "The pineal gland produces melatonin; it helps regulate circadian rhythm.",
+      "explanation": "Melatonin is described as a natural hormone that helps time the body's daily sleep-wake cycle."
+    },
+    {
+      "id": "biphasic-sleep-0f2aa85214",
+      "type": "mcq",
+      "difficulty": "medium",
+      "prompt": "A night-shift worker is deciding how to sleep. Which approach does the post favor over flipping the circadian rhythm to sleep all noon?",
+      "options": [
+        "Sleep in one long block immediately after the shift and avoid morning light",
+        "Split sleep into separate periods and still get morning sun exposure",
+        "Sleep only during daylight and wake at night to match the shift",
+        "Use two 4-hour sleeps but skip sunlight to avoid waking up"
+      ],
+      "correct": 1,
+      "answer": "Split sleep into separate periods; the post says this is better than flipping circadian rhythm, and morning sun helps."
+    },
+    {
+      "id": "biphasic-sleep-a1de9fcb1f",
+      "type": "myth_or_fact",
+      "difficulty": "medium",
+      "prompt": "Sleeping during daylight and waking when the body expects darkness can lower melatonin and disrupt sleep architecture.",
+      "correct": true,
+      "answer": "True. The post says this pattern can reduce melatonin and disrupt sleep architecture.",
+      "explanation": "Melatonin is made by the pineal gland and helps regulate circadian rhythm."
+    },
+    {
+      "id": "biphasic-sleep-b80e56d41a",
+      "type": "scenario",
+      "difficulty": "hard",
+      "prompt": "Your friend starts night shifts and plans to sleep from 9 a.m. to 5 p.m. every day, with no morning light. Based on the post, what should you warn them about and suggest?",
+      "answer": "Warn that sleeping through daylight and waking in darkness can lower melatonin and disrupt sleep architecture; suggest at least 20-30 minutes of morning sun and a consistent sleep schedule.",
+      "explanation": "The post also links lack of sun to mood and depression risk, and low vitamin D to fatigue and muscle weakness."
+    },
+    {
+      "id": "biphasic-sleep-261d29116c",
+      "type": "recall",
+      "difficulty": "easy",
+      "prompt": "According to the post, low vitamin D is correlated with which two problems?",
+      "answer": "Fatigue and muscle weakness."
+    },
+    {
+      "id": "biphasic-sleep-30395734e8",
+      "type": "explain",
+      "difficulty": "medium",
+      "prompt": "Explain like I'm 10: why can sleeping all day and staying awake all night make sleep worse?",
+      "answer": "Your body uses light and darkness to time sleep. If you sleep in daylight and stay awake in darkness, your brain may make less melatonin, the sleep-timing hormone, so sleep becomes less solid and well-structured."
+    },
+    {
+      "id": "biphasic-sleep-86654e5814",
+      "type": "odd_one_out",
+      "difficulty": "medium",
+      "prompt": "Which item is NOT one of the harms or risks the post links to insufficient sun exposure?",
+      "options": [
+        "Higher risk of depression",
+        "Fatigue linked to low vitamin D",
+        "Muscle weakness linked to low vitamin D",
+        "Improved circadian rhythm"
+      ],
+      "correct": 3,
+      "answer": "Improved circadian rhythm is not a harm; the post links lack of sun to mood/depression risk and low vitamin D to fatigue and muscle weakness."
+    },
+    {
+      "id": "biphasic-sleep-7b888b8d3a",
+      "type": "recall",
+      "difficulty": "easy",
+      "prompt": "What basic sleep habit does the post say to maintain, even if you use biphasic sleep?",
+      "answer": "A consistent sleep schedule.",
+      "explanation": "The post ends by saying not to mess up a consistent sleep schedule."
+    }
+  ]
+}
