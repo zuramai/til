@@ -1,0 +1,106 @@
+{
+  "slug": "coffee-notes",
+  "title": "Coffee Notes",
+  "url": "/coffee-notes/",
+  "sourceHash": "001822c5c2cc82e64d27a37a5d25aefe8444998c5c1108af0dc8a1ce59b60fe2",
+  "promptVersion": 1,
+  "model": "deepseek/deepseek-v4.1-flash-1017",
+  "generatedAt": "2026-12-03T16:07:32.222Z",
+  "cards": [
+    {
+      "id": "coffee-notes-886e1b4949",
+      "type": "recall",
+      "difficulty": "easy",
+      "prompt": "Coffee grown at high altitude typically lands on which part of the flavor spectrum?",
+      "answer": "Brighter, floral and fruity notes.",
+      "explanation": "Beans from lower altitudes swing the other way: heavier, earthy and cocoa-like."
+    },
+    {
+      "id": "coffee-notes-3049ea8ba6",
+      "type": "cloze",
+      "difficulty": "medium",
+      "prompt": "Among roast levels, a ____ roast is the one that best preserves the flavors of where the beans were grown.",
+      "answer": "light",
+      "explanation": "Light roast keeps origin character; darker roasts layer on caramel, chocolate and smoke."
+    },
+    {
+      "id": "coffee-notes-c373f0bcfe",
+      "type": "mcq",
+      "difficulty": "medium",
+      "prompt": "What does the processing method — how the picked cherry is fermented, washed and dried — mainly change in the cup?",
+      "options": [
+        "The caffeine hit",
+        "Fruitiness, acidity and sweetness",
+        "The physical size of the bean",
+        "Only the color of the roasted bean"
+      ],
+      "correct": 1,
+      "answer": "Fruitiness, acidity and sweetness — some fermentation styles even push tropical fruit notes."
+    },
+    {
+      "id": "coffee-notes-81bbd3383b",
+      "type": "scenario",
+      "difficulty": "hard",
+      "prompt": "A friend wants to taste the terroir of a single-origin bean but buys a very dark roast. What will they likely get instead, and what roast should they choose?",
+      "answer": "They'll mostly taste caramel, chocolate and smoky notes that cover up origin character — a light roast preserves origin flavors best.",
+      "explanation": "Medium roast sits in between, balancing sweetness with nuts and cocoa."
+    },
+    {
+      "id": "coffee-notes-9b3f21e651",
+      "type": "odd_one_out",
+      "difficulty": "medium",
+      "prompt": "Which of these is NOT a brewing/freshness variable that changes how the coffee tastes?",
+      "options": [
+        "Water temperature",
+        "Grind size",
+        "Brew method",
+        "Growing altitude"
+      ],
+      "correct": 3,
+      "answer": "Growing altitude is a growing condition, not a brewing or freshness variable."
+    },
+    {
+      "id": "coffee-notes-fe7ec38ac0",
+      "type": "myth_or_fact",
+      "difficulty": "medium",
+      "prompt": "Two bags of the exact same coffee variety will always taste identical.",
+      "correct": false,
+      "answer": "False — variety is only one factor; growing conditions, processing, roast level and brewing/freshness all shift the cup."
+    },
+    {
+      "id": "coffee-notes-39c01172af",
+      "type": "sequence",
+      "difficulty": "medium",
+      "prompt": "Order these roast profiles from lightest to darkest by the notes each emphasizes.",
+      "items": [
+        "Light — origin flavors preserved",
+        "Medium — sweetness balanced with nuts and cocoa",
+        "Dark — caramel, chocolate and smoky notes"
+      ],
+      "answer": "Light (origin) → medium (sweet and nutty/cocoa) → dark (caramel, chocolate, smoky)."
+    },
+    {
+      "id": "coffee-notes-613afad103",
+      "type": "explain",
+      "difficulty": "medium",
+      "prompt": "Explain like I'm 10: why can the same kind of coffee bean taste fruity in one bag and chocolatey in another?",
+      "answer": "Lots of things change what the bean tastes like before it ever reaches your cup: the hill it grew on, how the fruit was fermented and dried, and how dark it was roasted. Then your brewing — water heat, grind, method, freshness — tilts the flavor again.",
+      "explanation": "A light roast keeps the fruity origin flavors; a dark roast buries them under caramel and smoke."
+    },
+    {
+      "id": "coffee-notes-9039510bf4",
+      "type": "riddle",
+      "difficulty": "hard",
+      "prompt": "I sit between picking and roasting: I ferment, wash and dry the cherry. Push me one way and the cup turns tropical; neglect me and it goes flat. What am I?",
+      "answer": "The processing method.",
+      "explanation": "It's the step that shapes fruitiness, acidity and sweetness before roasting even begins."
+    },
+    {
+      "id": "coffee-notes-bdd793eeb4",
+      "type": "recall",
+      "difficulty": "easy",
+      "prompt": "Name the five factors that make coffee beans from the same plant taste different.",
+      "answer": "Growing conditions, variety, processing method, roast level, and brewing/freshness."
+    }
+  ]
+}
