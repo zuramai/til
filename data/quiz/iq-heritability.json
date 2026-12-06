@@ -1,0 +1,98 @@
+{
+  "slug": "iq-heritability",
+  "title": "IQ Heritability",
+  "url": "/iq-heritability/",
+  "sourceHash": "826dc93a9176fbaeb6915e96f317d05c8407a5552e99ab86c85d22b4ae500b78",
+  "promptVersion": 1,
+  "model": "deepseek/deepseek-v4.1-flash-1017",
+  "generatedAt": "2026-12-06T22:56:47.816Z",
+  "cards": [
+    {
+      "id": "iq-heritability-2d171d3f62",
+      "type": "recall",
+      "difficulty": "easy",
+      "prompt": "What two broad kinds of influence combine to shape a person's intelligence?",
+      "answer": "Genes and environment.",
+      "explanation": "The two are entangled, which is exactly why disentangling them is so hard."
+    },
+    {
+      "id": "iq-heritability-e991e5dfb2",
+      "type": "cloze",
+      "difficulty": "easy",
+      "prompt": "The post's key framing: genetics is ____, not certainty.",
+      "answer": "probability",
+      "explanation": "Inheritance shifts the odds of a trait appearing; it does not lock the outcome in."
+    },
+    {
+      "id": "iq-heritability-cf5e7385be",
+      "type": "mcq",
+      "difficulty": "medium",
+      "prompt": "Why is it so hard to state exactly how much of intelligence comes from genes?",
+      "options": [
+        "Genetic and environmental influences on a trait like intelligence are difficult to separate",
+        "Intelligence has no genetic component at all",
+        "Genome studies have found exactly one IQ gene but hide the result",
+        "Environment only matters before birth"
+      ],
+      "correct": 0,
+      "answer": "Genetic and environmental influences are hard to separate, so their contributions can't be cleanly divided.",
+      "explanation": "Both act together on the same trait, muddying any simple split."
+    },
+    {
+      "id": "iq-heritability-dd784b5f47",
+      "type": "recall",
+      "difficulty": "medium",
+      "prompt": "What have genome-wide studies of IQ variants concluded so far about a 'smart gene'?",
+      "answer": "No single gene with a major role in IQ differences has been conclusively identified; intelligence likely involves many genes.",
+      "explanation": "Effects appear spread across many genes rather than concentrated in one."
+    },
+    {
+      "id": "iq-heritability-9ff011eade",
+      "type": "myth_or_fact",
+      "difficulty": "medium",
+      "prompt": "Two highly intelligent parents are guaranteed to have a highly intelligent child.",
+      "correct": false,
+      "answer": "Myth — genetics works in probabilities, so two very smart people can still have an average child.",
+      "explanation": "Complex gene combinations plus environment mean outcomes vary even within the same family."
+    },
+    {
+      "id": "iq-heritability-2ab7b8e367",
+      "type": "explain",
+      "difficulty": "medium",
+      "prompt": "Explain like I'm 10: why can two very smart parents have an average kid?",
+      "answer": "Smarts come from lots of genes working together plus the world you grow up in. A child gets a shuffled mix of those genes, so the mix can come out ordinary even when both parents are brilliant.",
+      "explanation": "Genes raise the odds of high ability rather than dictating it."
+    },
+    {
+      "id": "iq-heritability-18a862bbac",
+      "type": "scenario",
+      "difficulty": "hard",
+      "prompt": "Couple A (both very high IQ) and Couple B (both average IQ) raise their kids in almost identical environments. Whose child has better odds of high cognitive ability, and why?",
+      "answer": "Couple A's child has statistically better odds, because high-scoring parents raise the probability of passing on high cognitive ability — but it's only odds, and environment still pushes the outcome further.",
+      "explanation": "Same environment, different parental IQ: the genetic starting probability differs, not the guarantee."
+    },
+    {
+      "id": "iq-heritability-63b8b7d4df",
+      "type": "odd_one_out",
+      "difficulty": "medium",
+      "prompt": "Which claim about the genetics of intelligence does NOT fit the evidence described?",
+      "options": [
+        "A single gene accounts for most IQ differences between people",
+        "Intelligence likely involves many genes",
+        "Environment also shapes intelligence",
+        "Identical environments do not erase the effect of parents' IQ"
+      ],
+      "correct": 0,
+      "answer": "The single-gene claim is the odd one out — no one gene with a major effect has been conclusively found.",
+      "explanation": "Effects seem dispersed across many genes, not concentrated in a master gene."
+    },
+    {
+      "id": "iq-heritability-fad05f0401",
+      "type": "riddle",
+      "difficulty": "hard",
+      "prompt": "I never promise an outcome — I only tilt the odds. The world around you can push me further. What am I?",
+      "answer": "The genetic contribution to intelligence: it raises the probability of high cognitive ability, while environment pushes it further.",
+      "explanation": "Probability, not destiny — that's the core lesson about heritability."
+    }
+  ]
+}
