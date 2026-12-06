@@ -1,0 +1,104 @@
+{
+  "slug": "cara-membersihkan-bekas-keringat-di-baju",
+  "title": "Cara Membersihkan Bekas Keringat Di Baju",
+  "url": "/cara-membersihkan-bekas-keringat-di-baju/",
+  "sourceHash": "91978367ed80649f8275e427c1eb55e5ab3e568d086827573e46e64759bf7205",
+  "promptVersion": 1,
+  "model": "deepseek/deepseek-v4.1-flash-1017",
+  "generatedAt": "2026-12-06T00:27:09.129Z",
+  "cards": [
+    {
+      "id": "cara-membersihkan-bekas-keringat-di-baju-0386566d2b",
+      "type": "recall",
+      "difficulty": "easy",
+      "prompt": "Noda bekas keringat di baju terutama terbentuk dari dua komponen apa?",
+      "answer": "Sebum dan dirt atau kotoran.",
+      "explanation": "Keringat yang mengering bukan satu-satunya penyebab; minyak tubuh dan kotoran yang menempel ikut membentuk noda."
+    },
+    {
+      "id": "cara-membersihkan-bekas-keringat-di-baju-35640c1c54",
+      "type": "recall",
+      "difficulty": "medium",
+      "prompt": "Enzim apa yang perlu ada dalam detergen agar bekas keringat lebih mudah hilang?",
+      "answer": "Lipase atau DNase.",
+      "explanation": "Detergen berenzim lipase atau DNase dianjurkan untuk menangani noda bekas keringat."
+    },
+    {
+      "id": "cara-membersihkan-bekas-keringat-di-baju-74ac5dfdbf",
+      "type": "cloze",
+      "difficulty": "easy",
+      "prompt": "Enzim pada detergen baru aktif bekerja pada air bersuhu sekitar ____ °C.",
+      "answer": "40",
+      "explanation": "Suhu air sekitar 40 °C membuat enzim bisa bekerja menghilangkan noda."
+    },
+    {
+      "id": "cara-membersihkan-bekas-keringat-di-baju-f1e6376545",
+      "type": "myth_or_fact",
+      "difficulty": "medium",
+      "prompt": "Untuk menghilangkan bekas keringat, bilasan terakhir sebaiknya memakai softener atau cuka.",
+      "correct": false,
+      "answer": "Mitos. Softener dan cuka justru tidak dianjurkan untuk bilasan terakhir; gunakan citric acid saat rinsing.",
+      "explanation": "Citric acid dipakai pada tahap rinsing sebagai ganti softener atau cuka."
+    },
+    {
+      "id": "cara-membersihkan-bekas-keringat-di-baju-a9bd632fd2",
+      "type": "mcq",
+      "difficulty": "easy",
+      "prompt": "Bahan yang dianjurkan untuk tahap rinsing atau bilasan terakhir saat menghilangkan bekas keringat adalah...",
+      "options": [
+        "Softener pakaian",
+        "Cuka dapur",
+        "Citric acid",
+        "Pemutih klorin"
+      ],
+      "correct": 2,
+      "answer": "Citric acid. Softener dan cuka justru dihindari pada bilasan terakhir."
+    },
+    {
+      "id": "cara-membersihkan-bekas-keringat-di-baju-52b11a784b",
+      "type": "scenario",
+      "difficulty": "hard",
+      "prompt": "Temanmu ingin menghilangkan noda membandel di kemeja putih yang tampak dekil dengan metode Spa Day. Ia akan merendamnya semalaman. Air rendaman seperti apa yang disarankan?",
+      "answer": "Air 40 °C yang dicampur Vanish dan detergen berenzim; setelah rendam tidak perlu dibilas, lalu lanjut dicuci di mesin.",
+      "explanation": "Setelah rendaman, pakaian bisa langsung masuk mesin cuci dengan tambahan detergen."
+    },
+    {
+      "id": "cara-membersihkan-bekas-keringat-di-baju-1577ec81ff",
+      "type": "sequence",
+      "difficulty": "hard",
+      "prompt": "Urutan langkah Spa Day untuk pakaian putih yang dekil:",
+      "items": [
+        "Rendam semalaman di air 40 °C bersama Vanish dan detergen berenzim.",
+        "Pindahkan ke mesin cuci dan tambahkan detergen lagi.",
+        "Bila perlu, tambahkan amonia untuk menaikkan pH.",
+        "Taruh citric acid di kompartemen softener untuk menurunkan pH kembali.",
+        "Cuci dengan air 40 °C."
+      ],
+      "answer": "Rendam semalaman di air 40 °C dengan Vanish dan detergen berenzim, lalu cuci di mesin dengan detergen tambahan; amonia opsional untuk menaikkan pH dan citric acid di kompartemen softener untuk menurunkannya kembali."
+    },
+    {
+      "id": "cara-membersihkan-bekas-keringat-di-baju-1afbf4e28d",
+      "type": "recall",
+      "difficulty": "medium",
+      "prompt": "Dalam metode Spa Day, apa peran amonia dan citric acid?",
+      "answer": "Amonia untuk menaikkan pH, sedangkan citric acid untuk menurunkan pH kembali normal.",
+      "explanation": "Keduanya dipakai sebagai pengatur pH selama proses pencucian."
+    },
+    {
+      "id": "cara-membersihkan-bekas-keringat-di-baju-b6c00d72d4",
+      "type": "cloze",
+      "difficulty": "medium",
+      "prompt": "Setelah direndam semalaman dalam larutan Vanish dan detergen berenzim, pakaian tidak perlu ____ sebelum masuk mesin cuci.",
+      "answer": "dibilas",
+      "explanation": "Rendaman bisa langsung dilanjutkan ke mesin cuci dengan tambahan detergen."
+    },
+    {
+      "id": "cara-membersihkan-bekas-keringat-di-baju-4225b3fdeb",
+      "type": "explain",
+      "difficulty": "medium",
+      "prompt": "Jelaskan seperti ke anak 10 tahun: kenapa detergen berenzim untuk bekas keringat sebaiknya dipakai dengan air sekitar 40 °C?",
+      "answer": "Karena enzim butuh suhu sekitar 40 °C untuk aktif. Di suhu itu enzim bisa memecah sebum dan kotoran penyebab noda, jadi cucian lebih bersih.",
+      "explanation": "Kalau airnya tidak di sekitar suhu itu, enzim tidak bekerja dengan baik."
+    }
+  ]
+}
