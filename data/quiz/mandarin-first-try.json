@@ -1,0 +1,11 @@
+{
+  "slug": "mandarin-first-try",
+  "title": "Mandarin Duolingo First Try",
+  "url": "/mandarin-first-try/",
+  "sourceHash": "b7cac12ef630b53c45f93b836b8ddf8db720a846a632a04af63f37740d1fb111",
+  "promptVersion": 1,
+  "model": "deepseek/deepseek-v4.1-flash-1017",
+  "generatedAt": "2026-12-08T08:35:42.873Z",
+  "skipReason": "too-short",
+  "cards": []
+}
