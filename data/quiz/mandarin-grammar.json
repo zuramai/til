@@ -1,0 +1,11 @@
+{
+  "slug": "mandarin-grammar",
+  "title": "Chinese Grammar",
+  "url": "/mandarin-grammar/",
+  "sourceHash": "fe2f590fe4165293c5aece46bb82d3dc58e7a6260d22069ffb006f4b8f2994a0",
+  "promptVersion": 1,
+  "model": "deepseek/deepseek-v4.1-flash-1017",
+  "generatedAt": "2026-12-09T16:03:00.480Z",
+  "skipReason": "too-short",
+  "cards": []
+}
