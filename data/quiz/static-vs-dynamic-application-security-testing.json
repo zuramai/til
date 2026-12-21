@@ -1,0 +1,84 @@
+{
+  "slug": "static-vs-dynamic-application-security-testing",
+  "title": "Static Vs Dynamic Application Security Testing",
+  "url": "/static-vs-dynamic-application-security-testing/",
+  "sourceHash": "a631a99e4d69d2ab17bce9e03a7d425c33216367552d94aea764c9a134828f8c",
+  "promptVersion": 1,
+  "model": "deepseek/deepseek-v4.1-flash-1017",
+  "generatedAt": "2026-12-21T10:12:25.919Z",
+  "cards": [
+    {
+      "id": "static-vs-dynamic-application-security-testing-30edbd3e70",
+      "type": "recall",
+      "difficulty": "easy",
+      "prompt": "What does it mean that SAST is a 'static' security test?",
+      "answer": "It inspects the application's source code without executing the application.",
+      "explanation": "Because nothing runs, SAST can be done the moment code exists — even before the app is buildable."
+    },
+    {
+      "id": "static-vs-dynamic-application-security-testing-37d4e9035c",
+      "type": "cloze",
+      "difficulty": "easy",
+      "prompt": "SAST works from the code content itself, which classifies it as ____-box testing.",
+      "answer": "white",
+      "explanation": "White-box means the tester sees the internals (the code), unlike testing a live app from the outside."
+    },
+    {
+      "id": "static-vs-dynamic-application-security-testing-4fc865bef5",
+      "type": "recall",
+      "difficulty": "easy",
+      "prompt": "In which SDLC phases is DAST normally carried out?",
+      "answer": "During QA testing, staging, or production — i.e., once a working, running application exists."
+    },
+    {
+      "id": "static-vs-dynamic-application-security-testing-b8ecea2cc6",
+      "type": "mcq",
+      "difficulty": "medium",
+      "prompt": "A tester finds that an internal admin page is reachable by anyone on the staging server because of a runtime misconfiguration. Which kind of testing produced this finding?",
+      "options": [
+        "SAST, because misconfigurations are code patterns",
+        "DAST, because it probes a live, running app from the outside",
+        "Neither — this is only found by code review",
+        "SAST, because it scans configuration files at commit time"
+      ],
+      "correct": 1,
+      "answer": "DAST. Runtime misconfigurations and exposed endpoints are exactly the class of issues found by attacking a running application from outside."
+    },
+    {
+      "id": "static-vs-dynamic-application-security-testing-568a151160",
+      "type": "odd_one_out",
+      "difficulty": "medium",
+      "prompt": "Which item does NOT belong in a list of things SAST is good at catching?",
+      "options": [
+        "Hardcoded secrets",
+        "Insecure coding patterns",
+        "Logic and data-flow flaws",
+        "Runtime misconfigurations"
+      ],
+      "correct": 3,
+      "answer": "Runtime misconfigurations only appear once the app is deployed and running, so they fall to DAST rather than SAST."
+    },
+    {
+      "id": "static-vs-dynamic-application-security-testing-13aff10ec1",
+      "type": "myth_or_fact",
+      "difficulty": "medium",
+      "prompt": "DAST can only find flaws if it is given the application's source code.",
+      "correct": false,
+      "answer": "Myth — DAST works from the outside against a live application, so source code access is not what it relies on."
+    },
+    {
+      "id": "static-vs-dynamic-application-security-testing-8ea8be008e",
+      "type": "scenario",
+      "difficulty": "hard",
+      "prompt": "Your team wants two things: catch risky code before it gets merged, and learn whether the deployed site leaks endpoints or breaks session handling. Which test covers which goal?",
+      "answer": "Run SAST on the codebase early in development to catch insecure patterns, data-flow flaws, and hardcoded secrets before merge; run DAST against the QA/staging/production deployment to surface exposed endpoints, runtime misconfigurations, and auth/session problems."
+    },
+    {
+      "id": "static-vs-dynamic-application-security-testing-6aacbb9fa8",
+      "type": "explain",
+      "difficulty": "medium",
+      "prompt": "Explain like I'm 10: why do we need both SAST and DAST instead of just one?",
+      "answer": "SAST is like a teacher reading your homework before you hand it in — it spots mistakes in the writing itself, very early. DAST is like actually flying the paper airplane: some problems (like it crashing because of how it was launched) only show up when it really runs. So one checks the recipe, the other tastes the cake."
+    }
+  ]
+}
