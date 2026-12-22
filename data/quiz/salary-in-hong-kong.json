@@ -1,0 +1,90 @@
+{
+  "slug": "salary-in-hong-kong",
+  "title": "Salary In Hong Kong",
+  "url": "/salary-in-hong-kong/",
+  "sourceHash": "95e4ea511be466d1c43728070136d55b10126d3cb4ac6fba236eb75edbcfe617",
+  "promptVersion": 1,
+  "model": "deepseek/deepseek-v4.1-flash-1017",
+  "generatedAt": "2026-12-22T13:15:28.012Z",
+  "cards": [
+    {
+      "id": "salary-in-hong-kong-d352609b1c",
+      "type": "recall",
+      "difficulty": "easy",
+      "prompt": "What is the approximate average salary in Hong Kong in local currency?",
+      "answer": "About HKD 20K.",
+      "explanation": "The post uses this figure and converts it to roughly US$2,553."
+    },
+    {
+      "id": "salary-in-hong-kong-312648bc5c",
+      "type": "recall",
+      "difficulty": "easy",
+      "prompt": "Using the post’s exchange rate of US$1 = HK$7.83, roughly how many US dollars is HKD 20K?",
+      "answer": "About US$2,553.",
+      "explanation": "This is the post’s dollar equivalent for the average Hong Kong salary."
+    },
+    {
+      "id": "salary-in-hong-kong-f069ab57fb",
+      "type": "cloze",
+      "difficulty": "medium",
+      "prompt": "For a fresh graduate or entry-level software engineer in Hong Kong, the pay range given is HK$____.",
+      "answer": "15K–25K",
+      "explanation": "This is the entry band before mid-level and senior pay."
+    },
+    {
+      "id": "salary-in-hong-kong-263bdec038",
+      "type": "mcq",
+      "difficulty": "medium",
+      "prompt": "Which pay band matches a mid-level software engineer in Hong Kong?",
+      "options": [
+        "HK$15K–25K",
+        "HK$40K–50K",
+        "HK$50K–80K",
+        "HK$90K and above"
+      ],
+      "correct": 1,
+      "answer": "HK$40K–50K is the mid-level band.",
+      "explanation": "Entry is listed as 15K–25K and senior as 50K–80K."
+    },
+    {
+      "id": "salary-in-hong-kong-e9209dd42a",
+      "type": "recall",
+      "difficulty": "medium",
+      "prompt": "What salary level is described as high for software engineering in Hong Kong?",
+      "answer": "HK$90K.",
+      "explanation": "It sits above the listed senior range of HK$50K–80K."
+    },
+    {
+      "id": "salary-in-hong-kong-6c9e5080e3",
+      "type": "scenario",
+      "difficulty": "hard",
+      "prompt": "A Hong Kong software engineer earns HK$55K. Which experience band does that fit best, given the post’s ranges?",
+      "answer": "Senior, because HK$55K falls inside the HK$50K–80K senior range.",
+      "explanation": "Mid-level tops out around HK$50K, so HK$55K is just above it."
+    },
+    {
+      "id": "salary-in-hong-kong-bd456cd23a",
+      "type": "myth_or_fact",
+      "difficulty": "medium",
+      "prompt": "HK$90K is a typical mid-level software engineering salary in Hong Kong.",
+      "correct": false,
+      "answer": "False: HK$90K is considered high; mid-level pay is around HK$40K–50K.",
+      "explanation": "The post places HK$90K above even the senior band."
+    },
+    {
+      "id": "salary-in-hong-kong-e3a9d0f7d8",
+      "type": "odd_one_out",
+      "difficulty": "medium",
+      "prompt": "Which salary does NOT fit the fresh graduate / entry-level software engineer range in Hong Kong?",
+      "options": [
+        "HK$15K",
+        "HK$20K",
+        "HK$25K",
+        "HK$40K"
+      ],
+      "correct": 3,
+      "answer": "HK$40K, since entry-level is listed as HK$15K–25K.",
+      "explanation": "HK$40K is closer to the mid-level band."
+    }
+  ]
+}
